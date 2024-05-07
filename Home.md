@@ -6,7 +6,7 @@ This project is an OS build based on Debian. It doesn't modify any part of the o
 This project contains automated install&update scripts to take away all the time-wasting setup, such as installing packages, writing initial configs and debugging. Base packages of this build are window manager, status bar and keyboard hotkey daemon. Together they create graphical environment "out of the box" - default configuration files will be installed. Of course you can freely edit this files but default ones ensures that there're no debugging needed to start X session for the first time. Also, installation includes some basic utils like htop (cli process manager), arandr (GUI tool for monitor configuration) and many others.
 
 ### Here you can find some info about installation and configuration:
-- Installation
+- [Installation](https://github.com/qmaster0803/tilingDistro/wiki/Installation)
 - Configuration
 - Updating
 - Additional commands
