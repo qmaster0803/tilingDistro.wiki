@@ -1,0 +1,5 @@
+- [Home](https://github.com/qmaster0803/tilingDistro/wiki/Home)
+- Installation (WIP)
+- Configuration (WIP)
+- Updating (WIP)
+- Additional commands (WIP)
