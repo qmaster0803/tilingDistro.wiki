@@ -1,4 +1,4 @@
-# Welcome to the T wiki!
+# Welcome to the TilingOS wiki!
 
 This project is an OS build based on Debian. It doesn't modify any part of the original debian but installs lots of packages to create comfortable environment for everyday work and entertainment.
 
