@@ -7,7 +7,7 @@ This project contains automated install&update scripts to take away all the time
 
 ### Here you can find some info about installation and configuration:
 - [Installation](https://github.com/qmaster0803/tilingDistro/wiki/Installation)
-- Configuration
+- [Configuration](https://github.com/qmaster0803/tilingDistro/wiki/Configuration)
 - Updating
 - Additional commands
 
